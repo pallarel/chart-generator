@@ -1,0 +1,25 @@
+# Local datasets, precomputed features, and training artifacts
+/data/
+/runs/
+/checkpoints/
+/wandb/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration
+.env
+.env.*
+!.env.example
